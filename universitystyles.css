@@ -140,6 +140,28 @@ flex-wrap: wrap; }
   
 }
 
+.thanks {
+  color: #00FFBF;
+}
+
+.nonpersonallink {
+  color: #2F99B1;
+}
+
+.imagescale0 {
+width: min(80%, 1180px);
+align-items:center;
+}
+
+.imagescale1 {
+width: min(60%, 885px);
+align-items:center;
+}
+
+.imagescale3 {
+width: min(40%, 590px);
+align-items:center;
+}
 /* Style tab links */
 .tablink {
   display:flex;
@@ -167,12 +189,18 @@ flex-wrap: wrap; }
   padding: 52px 2px;
   height: 100%;
 }
-
-.player {
-  width: "600";
-  justify-content: center;
+.video {
+  padding-left: 80px;
 }
 
+.player {
+  width: min(80%, 1180px);
+  align-content: center;
+}
+.player2 {
+  width: min(60%, 885px);
+  justify-content: center;
+}
 .imagesingle {
     width: 100;
     height: auto;
