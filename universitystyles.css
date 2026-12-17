@@ -189,18 +189,29 @@ align-items:center;
   padding: 52px 2px;
   height: 100%;
 }
+
+.videobackground {
+width: min(80%, 1180px);
+align-content: center;
+background: url("images/animation/principlesofanimation/story11.png");
+align-items:center;
+}
+
 .video {
   padding-left: 80px;
+  
 }
 
 .player {
   width: min(80%, 1180px);
   align-content: center;
 }
+
 .player2 {
   width: min(60%, 885px);
   justify-content: center;
 }
+
 .imagesingle {
     width: 100;
     height: auto;
